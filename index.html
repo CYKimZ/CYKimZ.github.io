@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>국민대학교 경영대학 김철영</title>
+<meta name="description" content="국민대학교 경영대학 김철영 교수. 조직행동, 인적자원관리, People Analytics.">
+<meta property="og:title" content="국민대학교 경영대학 김철영">
+<meta property="og:description" content="국민대학교 경영대학 김철영 교수. 조직행동, 인적자원관리, People Analytics.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap">
+<style>
+/* Resume sheet: dark charcoal sidebar (photo, name, contact) + white main column with heavy headings and short rules */
+:root{
+  --paper:#FFFFFF; --desk:#E8E8EB; --side:#2F3139; --side-2:#3A3D46;
+  --ink:#232429; --muted:#6C6F78; --hair:#E4E4E8; --on-side:#FFFFFF; --on-side-mute:#B9BBC3;
+  --font:"Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0; background:var(--desk); color:var(--ink); font-family:var(--font); font-size:15px; line-height:1.5; font-weight:400; word-break:keep-all; -webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid #6C8CFF; outline-offset:3px}
+
+.sheet{display:grid; grid-template-columns:330px minmax(0,1fr); max-width:1180px; margin:40px auto; background:var(--paper); box-shadow:0 20px 60px rgba(35,36,41,.14)}
+
+/* sidebar */
+aside{background:var(--side); color:var(--on-side)}
+.photo{aspect-ratio:1/1.02; background:#F2F2F4; overflow:hidden; display:grid; place-items:center}
+.photo img{width:100%; height:100%; object-fit:cover; object-position:50% 30%; display:block}
+.photo .mono{font-size:110px; font-weight:900; color:#C9CAD0}
+.side-body{padding-block:30px 40px; padding-left:max(38px, env(safe-area-inset-left, 0px)); padding-right:38px; display:grid; gap:34px}
+.name h1{margin:0; font-size:54px; line-height:1; font-weight:900; letter-spacing:-.03em}
+.name .en{margin:10px 0 0; font-size:16px; font-weight:500; letter-spacing:-.005em}
+.name .role{margin:2px 0 0; font-size:14.5px; color:var(--on-side-mute); font-weight:300}
+.bar{display:block; width:64px; height:3px; background:currentColor; margin-top:12px}
+aside h2{margin:0; font-size:21px; font-weight:900; letter-spacing:-.02em; line-height:1.2}
+aside h2 .bar{width:44px; margin-top:8px}
+.side-list{list-style:none; margin:14px 0 0; padding:0; display:grid; gap:9px}
+.side-list .sl{display:block; font-size:12.5px; color:var(--on-side-mute); letter-spacing:.02em}
+.side-list .sv{display:block; font-size:15px; font-weight:400; overflow-wrap:anywhere}
+.side-list a{text-decoration:none}
+.side-list a:hover{text-decoration:underline}
+.fields{list-style:none; margin:14px 0 0; padding:0; display:grid; gap:5px}
+.fields li{display:flex; align-items:center; gap:12px; font-size:15.5px}
+.fields li::before{content:""; width:14px; height:3px; background:var(--on-side)}
+aside .videos{grid-template-columns:1fr; gap:12px; margin-top:14px}
+aside .yt .play{width:46px; height:46px}
+.editor{gap:12px}
+.editor .sv{font-size:14.5px}
+
+/* main */
+main{padding-block:40px 44px; padding-left:60px; padding-right:max(60px, env(safe-area-inset-right, 0px)); min-width:0; display:grid; gap:32px; align-content:start}
+main h2{margin:0; font-size:25px; font-weight:900; letter-spacing:-.025em; line-height:1.2}
+main h2 .bar{width:46px; margin-top:9px}
+.sec-body{margin-top:14px}
+.lead{margin:0; font-size:18px; font-weight:700; letter-spacing:-.015em; line-height:1.45}
+.intro{margin:6px 0 0; color:var(--muted); max-width:44em}
+.row{display:grid; grid-template-columns:130px minmax(0,1fr); gap:24px; padding:4px 0}
+.row .k{font-size:13.5px; color:var(--muted); font-variant-numeric:tabular-nums; padding-top:1px}
+.row .v{font-size:14.5px; font-weight:300; min-width:0; line-height:1.5}
+.row .v b{font-weight:500}
+.row .org{display:block; font-size:13px; color:var(--muted); line-height:1.4}
+.row .v a{text-underline-offset:3px; text-decoration-color:#B8BAC2}
+.cite{overflow-wrap:anywhere}
+.cite i{font-style:italic}
+.src{font-size:12.5px; font-weight:500; color:var(--ink); margin-left:6px; text-decoration:underline; text-underline-offset:3px; white-space:nowrap}
+.sub{display:flex; align-items:baseline; gap:10px; margin:18px 0 4px; font-size:16.5px; font-weight:700}
+.sub:first-child{margin-top:0}
+.sub span{font-weight:400; color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums}
+.projects{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0 36px}
+.projects a{display:flex; gap:14px; padding:5px 0; border-bottom:1px solid var(--hair); text-decoration:none; font-weight:300}
+.projects a:hover{font-weight:500}
+.projects .pi{display:flex; gap:14px; padding:5px 0; border-bottom:1px solid var(--hair); font-weight:300}
+.pn{font-size:13px; color:var(--muted); font-variant-numeric:tabular-nums; padding-top:2px; width:22px; flex:none}
+.note{margin:0 0 8px; color:var(--muted); font-size:14px}
+.videos{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.yt{position:relative; display:block; aspect-ratio:16/9; max-width:100%; background:#D9DADF; overflow:hidden}
+.yt img{width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(.2)}
+.yt .play{position:absolute; inset:0; margin:auto; width:58px; height:58px; border-radius:50%; background:rgba(47,49,57,.9); display:grid; place-items:center}
+.yt .play::after{content:""; border-style:solid; border-width:10px 0 10px 16px; border-color:transparent transparent transparent #fff; margin-left:4px}
+.yt iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.yt .cap{position:absolute; left:14px; bottom:10px; font-size:13px; font-weight:500; color:var(--ink)}
+.yt img + .play + .cap{display:none}
+footer{font-size:13px; color:var(--muted); border-top:1px solid var(--hair); padding-top:12px}
+
+@media (max-width: 900px){
+  .sheet{grid-template-columns:1fr; margin:0; box-shadow:none}
+  aside{display:grid; grid-template-columns:220px minmax(0,1fr)}
+  .photo{aspect-ratio:auto; min-height:260px}
+  .side-body{padding-block:32px; padding-left:32px; padding-right:max(24px, env(safe-area-inset-right, 0px)); gap:24px}
+  .side-body .side-extra{display:none}
+  main{padding-block:40px 48px; padding-left:max(32px, env(safe-area-inset-left, 0px)); padding-right:max(32px, env(safe-area-inset-right, 0px)); gap:28px}
+  .mobile-only{display:block!important}
+}
+@media (max-width: 600px){
+  body{font-size:14.5px}
+  aside{grid-template-columns:1fr}
+  .photo{aspect-ratio:1/0.9; min-height:0}
+  .side-body{padding-left:max(20px, env(safe-area-inset-left, 0px)); padding-right:max(20px, env(safe-area-inset-right, 0px))}
+  .name h1{font-size:46px}
+  main{padding-left:max(20px, env(safe-area-inset-left, 0px)); padding-right:max(20px, env(safe-area-inset-right, 0px))}
+  main h2{font-size:22px}
+  .row{grid-template-columns:1fr; gap:0; padding:5px 0}
+  .projects, .videos{grid-template-columns:1fr}
+}
+.mobile-only{display:none}
+</style>
+
+</head>
+<body>
+<div class="sheet">
+  <aside>
+    <div class="photo" id="photo"><span class="mono" aria-hidden="true">김</span></div>
+    <div class="side-body">
+      <div class="name">
+        <h1>김철영</h1>
+        <p class="en">Cheol Young Kim, Ph.D.</p>
+        <p class="role">국민대학교 경영대학 부교수</p>
+        <span class="bar" aria-hidden="true"></span>
+      </div>
+
+      <section aria-labelledby="contact-h">
+        <h2 id="contact-h">연락처<span class="bar" aria-hidden="true"></span></h2>
+        <ul class="side-list">
+          <li><span class="sl">이메일</span><span class="sv"><a href="mailto:Kimzinc@kookmin.ac.kr">Kimzinc@kookmin.ac.kr</a></span></li>
+          <li><span class="sl">전화</span><span class="sv">02-910-4552</span></li>
+          <li><span class="sl">연구실</span><span class="sv">서울특별시 성북구 국민대학교 경영관 203호</span></li>
+        </ul>
+      </section>
+
+      <section class="side-extra" aria-labelledby="fields-h">
+        <h2 id="fields-h">강의 분야<span class="bar" aria-hidden="true"></span></h2>
+        <ul class="fields">
+<li>조직행동론</li>
+<li>조직이론</li>
+<li>인적자원관리</li>
+<li>People Analytics</li>
+<li>연구방법론</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="video-h">
+        <h2 id="video-h">영상<span class="bar" aria-hidden="true"></span></h2>
+        <div class="videos">
+          <a class="yt" href="https://youtu.be/RMZAOXdvqBk" target="_blank" rel="noopener" aria-label="첫 번째 영상 유튜브에서 보기"><img src="https://i.ytimg.com/vi/RMZAOXdvqBk/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"></span><span class="cap">유튜브에서 보기</span></a>
+          <a class="yt" href="https://youtu.be/NiGfaQpbXrM" target="_blank" rel="noopener" aria-label="두 번째 영상 유튜브에서 보기"><img src="https://i.ytimg.com/vi/NiGfaQpbXrM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play"></span><span class="cap">유튜브에서 보기</span></a>
+        </div>
+      </section>
+
+    </div>
+  </aside>
+
+  <main>
+    <section aria-labelledby="profile-h">
+      <h2 id="profile-h">소개<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+        <p class="lead">조직의 문제를 사람에게서 답을 찾습니다.</p>
+        <p class="intro">조직에서의 인간 행동을 연구합니다. 학부에서 공학을, 대학원에서 경영학 인사조직을 전공했고, 교수가 된 뒤 People Analytics를 공부했습니다. 누구에게나 available한 사람이고 싶습니다.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="career-h">
+      <h2 id="career-h">경력<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">2025.3 – 현재</div><div class="v"><b>국민대학교 경영대학</b> 부교수</div></div>
+<div class="row"><div class="k">2023.3 – 2025.2</div><div class="v"><b>국민대학교 경영대학</b> 조교수</div></div>
+<div class="row"><div class="k">2019.3 – 2023.2</div><div class="v"><b>명지대학교 경영대학</b> 조교수</div></div>
+<div class="row"><div class="k">2018.3 – 2019.2</div><div class="v"><b>서울대학교 경영연구소</b> 연구원</div></div>
+<div class="row"><div class="k">2010.1 – 2011.1</div><div class="v"><b>삼성코닝정밀소재</b> 기술 연구원</div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="edu-h">
+      <h2 id="edu-h">학력<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">2011.3 – 2018.2</div><div class="v"><b>서울대학교</b> 경영학 박사</div></div>
+<div class="row"><div class="k">2003.3 – 2010.2</div><div class="v"><b>서울대학교</b> 재료공학 학사</div></div>
+      </div>
+    </section>
+
+    <section class="mobile-only" aria-labelledby="mfields-h">
+      <h2 id="mfields-h">강의 분야<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+        <ul class="projects mfields"><li><span class="pi"><span class="pn">01</span>조직행동론</span></li><li><span class="pi"><span class="pn">02</span>조직이론</span></li><li><span class="pi"><span class="pn">03</span>인적자원관리</span></li><li><span class="pi"><span class="pn">04</span>People Analytics</span></li><li><span class="pi"><span class="pn">05</span>연구방법론</span></li></ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="pubs-h">
+      <h2 id="pubs-h">연구 성과<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+        <h3 class="sub">국제 학술지 (SSCI)<span>14편</span></h3>
+<div class="row"><div class="k">2027</div><div class="v cite">Kim, C. Y., Cho, J. H., &amp; Lee, H. S. (2027). Developing agile teams from the inside out: The role of team and individual psychological capital. <i>Technological Forecasting &amp; Social Change, 235</i>, 124952. <a class="src" href="https://doi.org/10.1016/j.techfore.2026.124952" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2026</div><div class="v cite">Kim, C. Y. (2026). Which agency rates you well? Directional asymmetry in ESG rating divergence and firm value in South Korea. <i>SAGE Open, 16</i>(4), 1–20. <a class="src" href="https://doi.org/10.1177/21582440261518237" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2025</div><div class="v cite">Kim, C. Y. (2025). Linking individual and team engagement in agile team: A 2-1-2 mediational multilevel approach. <i>SAGE Open, 15</i>(4), 21582440251400838. <a class="src" href="https://journals.sagepub.com/doi/10.1177/21582440251400838" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2024</div><div class="v cite">Kim, C. Y. (2024). Innovation resistance of vulnerable workers: Focusing on corporate financial performance. <i>SAGE Open, 14</i>(3), 21582440241271176. <a class="src" href="https://journals.sagepub.com/doi/full/10.1177/21582440241271176" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2024</div><div class="v cite">Kim, C. Y. (2024). Innovative behavior, empowerment, and work engagement: Joint curvilinear effect on well-being. <i>Social Behavior and Personality: An International Journal, 52</i>(5), 13095E–13108E. <a class="src" href="https://doi.org/10.2224/sbp.13095" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2024</div><div class="v cite">Kim, C. Y. (2024). Social entrepreneurship, employment, and financial performance: A latent growth modeling approach. <i>SAGE Open, 14</i>(2), 21582440241249147. <a class="src" href="https://doi.org/10.1177/21582440241249147" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2023</div><div class="v cite">Kim, C. Y., &amp; Chung, H. S. (2023). The autoregressive cross-lagged effect of unions on job satisfaction and burnout. <i>Current Psychology, 42</i>(18), 15797–15812. <a class="src" href="https://doi.org/10.1007/s12144-022-02914-5" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2021</div><div class="v cite">Kim, C. Y. (2021). Perceived social loafing congruence between leaders and members: Effect on performance. <i>Social Behavior and Personality: An International Journal, 49</i>(6), 1–13. <a class="src" href="https://doi.org/10.2224/sbp.10266" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2021</div><div class="v cite">Shin, S. Y., &amp; Kim, C. Y. (2021). Does a competent member always obtain good results? The social identity perspective. <i>SAGE Open, 11</i>(1), 21582440211006144. <a class="src" href="https://doi.org/10.1177/21582440211006144" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2021</div><div class="v cite">Kim, C. Y. (2021). Psychological well-being, knowledge management behavior and performance: The moderating role of leader-member exchange. <i>Frontiers in Psychology, 12</i>, 566516. <a class="src" href="https://doi.org/10.3389/fpsyg.2021.566516" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2020</div><div class="v cite">Park, J. H., &amp; Kim, C. Y. (2020). Social enterprises, job creation, and social open innovation. <i>Journal of Open Innovation: Technology, Market, and Complexity, 6</i>(4), 120. <a class="src" href="https://www.mdpi.com/2199-8531/6/4/120" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2019</div><div class="v cite">Kim, C. Y., Lee, J. H., &amp; Shin, S. Y. (2019). Why are your employees leaving the organization? The interaction effect of role overload, perceived organizational support, and equity sensitivity. <i>Sustainability, 11</i>(3), 657. <a class="src" href="https://www.mdpi.com/2071-1050/11/3/657" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2015</div><div class="v cite">Kim, C. Y., &amp; Park, W. W. (2015). Emotionally exhausted employees' affective commitment: Testing moderating effects using three-way interactions. <i>Social Behavior and Personality: An International Journal, 43</i>(10), 1699–1714. <a class="src" href="https://www.ingentaconnect.com/content/sbp/sbp/2015/00000043/00000010/art00010" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2012</div><div class="v cite">Park, S., Park, W. W., Kim, S., &amp; Kim, C. Y. (2012). Team learning and creativity: The roles of exploitation and team cohesiveness. <i>Journal of Organizational Psychology, 12</i>(3/4), 71–82. <a class="src" href="https://www.academia.edu/download/83288794/ParkS_Web12_3__4_.pdf" target="_blank" rel="noopener">원문</a></div></div>
+        <h3 class="sub">국내 학술지 (KCI)<span>14편</span></h3>
+<div class="row"><div class="k">2023</div><div class="v cite">김철영 (2023). Goal, self-regulation and well-being: The moderating effect of supervisor close monitoring. <i>인적자원관리연구, 30</i>(4), 47–71. <a class="src" href="http://dx.doi.org/10.14396/jhrmr.2023.30.4.47" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2021</div><div class="v cite">전현정, 김철영 (2021). 사회적기업가정신은 고용가치와 재무가치를 창출하는가?: 국고보조금 규모와 일자리제공형 인증정책의 영향. <i>사회적가치와 기업연구, 14</i>(1), 3–31. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE10566656" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2020</div><div class="v cite">김철영 (2020). Effects of injustice on innovative behavior: The mediating roles of the social loafing and knowledge hiding tendency. <i>기업경영연구, 27</i>(4), 163–182. <a class="src" href="https://www.earticle.net/Article/A380177" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2020</div><div class="v cite">김철영, 김재구 (2020). 사회적 가치와 경제적 가치의 교차 인과관계 검증: 사회적 기업과 일반 기업의 비교를 중심으로. <i>인사조직연구, 28</i>(1), 85–114. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE10706818" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2019</div><div class="v cite">김철영 (2019). Psychological well-being and performance: Focused on the social loafing and job engagement. <i>인적자원관리연구, 26</i>(4), 65–82. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09399488" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2019</div><div class="v cite">김철영, 박지성 (2019). Meta-analytic review of the antecedents and consequences of employees' psychological well-being in job demand-control-support model. <i>동서연구, 31</i>(2), 33–63. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE10732498" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2019</div><div class="v cite">김철영, 박지성 (2019). Promotion speed and knowledge-sharing behavior: An analysis of self-enhancement motive. <i>경영경제연구, 41</i>(4), 25–46. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09285584" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite">김철영, 박지성 (2018). Conflict management and turnover intention: Multi-level curvilinearity and the moderating role of trust in leader. <i>한국산학기술학회 논문지, 19</i>(11), 253–263. <a class="src" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07578391" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite">김철영 (2018). 대처전략에 따른 심리적 웰빙의 회복 과정: 대처자원의 매개조절효과. <i>대한경영학회지, 31</i>(11), 2103–2124. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07576130" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite">김철영 (2018). Worst case scenario: The interaction effect of identity violation and emotional exhaustion. <i>인적자원관리연구, 25</i>(1), 101–118. <a class="src" href="https://kiss.kstudy.com/Detail/Ar?key=3586509" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite">김철영, 박지성 (2018). Promotion, justice perception, and organizational citizenship behavior: The moderating roles of self-efficacy and self-enhancement motive. <i>인적자원개발연구, 21</i>(3), 1–27. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07537019" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite">김철영 (2018). Active conflict management and turnover intention: Situational perspective. <i>경영교육연구, 33</i>(3), 463–491. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07627598" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2017</div><div class="v cite">김철영, 박원우 (2017). 조직 구성원의 심리적 안녕: 리뷰와 메타분석 연구. <i>인사조직연구, 25</i>(2), 15–67. <a class="src" href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE10774645" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2015</div><div class="v cite">김철영 (2015). 조직의 이형성(異形性)과 Absorptive Capacity, 그에 따른 산업 내 기술선택에 관한 연구. <i>Seoul Journal of Industrial Relations, 26</i>, 183–198. <a class="src" href="https://s-space.snu.ac.kr/handle/10371/145057" target="_blank" rel="noopener">원문</a></div></div>
+        <h3 class="sub">저서·역서<span>3권</span></h3>
+<div class="row"><div class="k">2024</div><div class="v cite"><i>조직행동론</i> (Griffin &amp; Phillips 저, 번역). 한경사, 2024. <a class="src" href="https://product.kyobobook.co.kr/detail/S000214964447" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2019</div><div class="v cite"><i>매니지먼트 이론 2.0: 최신 연구 동향과 전망</i>. 클라우드나인, 2019. <a class="src" href="https://www.yes24.com/Product/Goods/72255451" target="_blank" rel="noopener">원문</a></div></div>
+<div class="row"><div class="k">2018</div><div class="v cite"><i>행복경영, 윤리경영을 넘어서</i>. MSD미디어, 2018.</div></div>
+        <h3 class="sub">칼럼<span>1편</span></h3>
+<div class="row"><div class="k">2021</div><div class="v cite">ESG 지표, 교차 검증으로 신뢰 얻어야. <i>동아일보</i>, 2021년 6월 7일. <a class="src" href="https://www.donga.com/news/Opinion/article/all/20210607/107297104/1" target="_blank" rel="noopener">원문</a></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="awards-h">
+      <h2 id="awards-h">수상<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">2018</div><div class="v"><b>매경신진학자 논문상</b><span class="org">한국경영학회, 매일경제신문</span></div></div>
+<div class="row"><div class="k">2022</div><div class="v"><b>학술상</b><span class="org">명지대학교</span></div></div>
+<div class="row"><div class="k">2018</div><div class="v"><b>우수논문상</b><span class="org">한국인적자원개발학회</span></div></div>
+<div class="row"><div class="k">2020</div><div class="v"><b>우수논문상</b><span class="org">사회적기업학회</span></div></div>
+<div class="row"><div class="k">2021</div><div class="v"><b>벽소학술상</b><span class="org">한국기업경영학회</span></div></div>
+<div class="row"><div class="k">2024</div><div class="v"><b>우수심사자상</b><span class="org">대한리더십학회</span></div></div>
+<div class="row"><div class="k">2018</div><div class="v"><b>박사 후 연구계획서 우수상</b><span class="org">한국인사관리학회</span></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="grants-h">
+      <h2 id="grants-h">연구과제 선정<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">2026</div><div class="v"><b>AI 에이전트 도입에 따른 인간 정체성 위협과 혁신 임계질량 확보 기제 규명: 다수준 분석과 정체성 은폐 실험을 중심으로</b><span class="org">한국연구재단·교육부 인문사회분야 신진연구자지원사업</span></div></div>
+<div class="row"><div class="k">2026</div><div class="v"><b><a href="https://www.kookmin.ac.kr/comm/board/user/be8e117863cfd580d7ed5931a799207c/view.do?currentPageNo=1&amp;searchTy=0000&amp;searchValue=&amp;dataSeq=1076911&amp;parentSeq=1076911" target="_blank" rel="noopener">지방소멸 시대 민간 사회복지법인의 재정취약성: 돌봄통합지원법 적용 유형별 비교와 이중위험지역 식별</a></b><span class="org">아산사회복지재단 학술연구지원사업</span></div></div>
+<div class="row"><div class="k">2022</div><div class="v"><b>지속가능 지역기업 생태계 혁신 방안 연구</b><span class="org">중소기업기술정보진흥원</span></div></div>
+<div class="row"><div class="k">2020</div><div class="v"><b>경영성과가 좋은 사회적기업은 좋은 일자리를 창출하는가? 국고보조금과 총자산수익률의 영향</b><span class="org">사회적기업학회 우수연구지원사업</span></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="proj-h">
+      <h2 id="proj-h">People Analytics 프로젝트<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+        <p class="note">2026년에 진행하고 있는 AI 기반 프로젝트입니다. 제목을 누르면 상세 페이지가 열립니다.</p>
+        <ul class="projects">
+<li><a href="https://separated-busby-7f9.notion.site/31918409977b8027941ecd96024dc298" target="_blank" rel="noopener"><span class="pn">01</span>근태관리</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/31c18409977b8069bef4c105013ca894" target="_blank" rel="noopener"><span class="pn">02</span>인재유지·이직관리</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/32c18409977b808ab5fed87dfe7b4a02" target="_blank" rel="noopener"><span class="pn">03</span>보상·임금관리 (1) EDA</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/32e18409977b80f1bfb9f12521953ff3" target="_blank" rel="noopener"><span class="pn">04</span>보상·임금관리 (2) 검증</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/33318409977b80239f5ff6b03f51ce98" target="_blank" rel="noopener"><span class="pn">05</span>성과관리</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/33918409977b80d3be0ec3acb21dcd42" target="_blank" rel="noopener"><span class="pn">06</span>교육·역량개발</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/33d18409977b80a5b439cff8ea024547" target="_blank" rel="noopener"><span class="pn">07</span>Social Network</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/34f18409977b800e8162dd6838454101" target="_blank" rel="noopener"><span class="pn">08</span>인력운영·배치관리</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/36318409977b8022a6acfbada774d9da" target="_blank" rel="noopener"><span class="pn">09</span>직원경험(EX) (1)</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/36418409977b80b78cccea6a8537c355" target="_blank" rel="noopener"><span class="pn">10</span>직원경험(EX) (2)</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/37118409977b80e59d61d53c7c241d01" target="_blank" rel="noopener"><span class="pn">11</span>채용선발</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/42f18409977b80a7a43cdf57ad8a79dc" target="_blank" rel="noopener"><span class="pn">12</span>법무·노무 관련</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/42f18409977b8026aa2ff81a4db46927" target="_blank" rel="noopener"><span class="pn">13</span>오프라인 LLM</a></li>
+<li><a href="https://separated-busby-7f9.notion.site/42f18409977b803fb1ccc365042147d5" target="_blank" rel="noopener"><span class="pn">14</span>양자컴퓨팅 실습</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="soc-h">
+      <h2 id="soc-h">학회 활동<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">현재</div><div class="v">대한리더십학회 이사</div></div>
+<div class="row"><div class="k">현재</div><div class="v">한국인사조직학회 이사</div></div>
+<div class="row"><div class="k">2023.3 – 2025.2</div><div class="v">한국인사조직학회 감사</div></div>
+<div class="row"><div class="k">2022.3 – 2023.2</div><div class="v">한국인사조직학회 총괄상임이사</div></div>
+<div class="row"><div class="k">2021.3 – 2022.2</div><div class="v">한국생산성학회 사무처장</div></div>
+<div class="row"><div class="k">2022 – 2025</div><div class="v">한국윤리경영학회 이사</div></div>
+<div class="row"><div class="k">2022 – 2025</div><div class="v">대한경영학회 이사</div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="meditor-h">
+      <h2 id="meditor-h">편집위원·위원회<span class="bar" aria-hidden="true"></span></h2>
+      <div class="sec-body">
+<div class="row"><div class="k">현재</div><div class="v">인사조직연구 편집위원</div></div><div class="row"><div class="k">2024.3 – 현재</div><div class="v">국민대학교 생명윤리위원</div></div><div class="row"><div class="k">2022 – 2025</div><div class="v">인적자원개발연구 편집위원</div></div><div class="row"><div class="k">2022 – 2025</div><div class="v">리더십연구 편집위원</div></div>
+      </div>
+    </section>
+
+    <footer>© 김철영 Cheol Young Kim, Ph.D. 2026년 11월 업데이트</footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  var box = document.getElementById('photo');
+  var tries = ['profile.jpg','profile.png'], i = 0;
+  function next(){
+    if (i >= tries.length) return;
+    var img = new Image(); img.alt = '김철영 교수';
+    img.onload = function(){ box.innerHTML = ''; box.appendChild(img); };
+    img.onerror = function(){ i++; next(); };
+    img.src = tries[i];
+  }
+  next();
+})();
+</script>
+<script>
+document.querySelectorAll('a.yt').forEach(function(a){
+  a.addEventListener('click', function(ev){
+    var id = a.getAttribute('href').split('/').pop(); ev.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+    f.title = a.getAttribute('aria-label').replace(' 유튜브에서 보기','');
+    var w = document.createElement('div'); w.className = 'yt'; w.appendChild(f); a.replaceWith(w);
+  });
+});
+</script>
+</body>
+</html>
